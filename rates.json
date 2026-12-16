@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "Live data: BoC Valet API, Montreal Exchange CORRA Futures, Flow weekly research",
   "data_sources": {
     "boc_rate": "Bank of Canada Valet API (V39079)",
@@ -8,12 +8,12 @@
     "mortgage_rates": "Supabase market_rates (WOWA scrape)",
     "bank_consensus": "TD/RBC hold at 2.25%, Scotiabank/NBC rise to 2.75%"
   },
-  "prime": 4.7,
-  "bocRate": 2.5,
+  "prime": 4.95,
+  "bocRate": 2.75,
   "bondYields": {
-    "2yr": 3.23,
-    "5yr": 3.36,
-    "10yr": 3.62
+    "2yr": 3.19,
+    "5yr": 3.33,
+    "10yr": 3.59
   },
   "uninsured": {
     "1yr_fixed": 5.59,
@@ -22,7 +22,7 @@
     "4yr_fixed": 4.99,
     "5yr_fixed": 5.09,
     "vrm_discount": -0.6,
-    "vrm_effective": 4.1
+    "vrm_effective": 4.35
   },
   "insured": {
     "1yr_fixed": 5.04,
@@ -31,7 +31,7 @@
     "4yr_fixed": 4.44,
     "5yr_fixed": 4.49,
     "vrm_discount": -0.96,
-    "vrm_effective": 3.74
+    "vrm_effective": 3.99
   },
   "surcharges": {
     "rental": 0.25,
@@ -44,18 +44,18 @@
     "months": [
       {
         "date": "2026-12",
-        "prime": 4.7,
-        "boc": 2.5
+        "prime": 4.95,
+        "boc": 2.75
       },
       {
         "date": "2027-01",
-        "prime": 4.84,
-        "boc": 2.64
+        "prime": 5.0,
+        "boc": 2.8
       },
       {
         "date": "2027-02",
-        "prime": 4.97,
-        "boc": 2.77
+        "prime": 5.06,
+        "boc": 2.86
       },
       {
         "date": "2027-03",
@@ -79,8 +79,8 @@
       },
       {
         "date": "2027-07",
-        "prime": 5.21,
-        "boc": 3.01
+        "prime": 5.22,
+        "boc": 3.02
       },
       {
         "date": "2027-08",
@@ -99,98 +99,98 @@
       },
       {
         "date": "2027-11",
+        "prime": 5.27,
+        "boc": 3.07
+      },
+      {
+        "date": "2027-12",
         "prime": 5.28,
         "boc": 3.08
       },
       {
-        "date": "2027-12",
+        "date": "2028-01",
+        "prime": 5.28,
+        "boc": 3.08
+      },
+      {
+        "date": "2028-02",
         "prime": 5.29,
         "boc": 3.09
       },
       {
-        "date": "2028-01",
-        "prime": 5.3,
-        "boc": 3.1
-      },
-      {
-        "date": "2028-02",
-        "prime": 5.3,
-        "boc": 3.1
-      },
-      {
         "date": "2028-03",
-        "prime": 5.31,
-        "boc": 3.11
+        "prime": 5.3,
+        "boc": 3.1
       },
       {
         "date": "2028-04",
+        "prime": 5.3,
+        "boc": 3.1
+      },
+      {
+        "date": "2028-05",
+        "prime": 5.3,
+        "boc": 3.1
+      },
+      {
+        "date": "2028-06",
         "prime": 5.31,
         "boc": 3.11
       },
       {
-        "date": "2028-05",
-        "prime": 5.32,
-        "boc": 3.12
-      },
-      {
-        "date": "2028-06",
-        "prime": 5.32,
-        "boc": 3.12
-      },
-      {
         "date": "2028-07",
+        "prime": 5.31,
+        "boc": 3.11
+      },
+      {
+        "date": "2028-08",
+        "prime": 5.32,
+        "boc": 3.12
+      },
+      {
+        "date": "2028-09",
+        "prime": 5.32,
+        "boc": 3.12
+      },
+      {
+        "date": "2028-10",
         "prime": 5.33,
         "boc": 3.13
       },
       {
-        "date": "2028-08",
-        "prime": 5.34,
-        "boc": 3.14
-      },
-      {
-        "date": "2028-09",
-        "prime": 5.34,
-        "boc": 3.14
-      },
-      {
-        "date": "2028-10",
-        "prime": 5.34,
-        "boc": 3.14
-      },
-      {
         "date": "2028-11",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2028-12",
-        "prime": 5.35,
-        "boc": 3.15
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-01",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-02",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-03",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-04",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-05",
-        "prime": 5.34,
-        "boc": 3.14
+        "prime": 5.33,
+        "boc": 3.13
       },
       {
         "date": "2029-06",
@@ -352,9 +352,9 @@
   "scenarios": {
     "bull": {
       "label": "Rates Hold",
-      "terminalPrime": 4.7,
-      "terminalBoC": 2.5,
-      "description": "BoC holds at 2.5% indefinitely (TD, BMO dovish view). Prime stays at 4.7%."
+      "terminalPrime": 4.95,
+      "terminalBoC": 2.75,
+      "description": "BoC holds at 2.75% indefinitely (TD, BMO dovish view). Prime stays at 4.95%."
     },
     "base": {
       "label": "Market Pricing",
@@ -375,7 +375,7 @@
     "defaultMortgageAmount": 400000,
     "defaultAmortization": 25
   },
-  "notes": "Auto-generated 2026-12-15. Base = CORRA futures (3.13% terminal). Bull = TD/BMO dovish hold. Bear = RBC/Scotiabank hawkish (3.5% terminal). Forward curve uses step function at BoC meeting months.",
+  "notes": "Auto-generated 2026-12-16. Base = CORRA futures (3.13% terminal). Bull = TD/BMO dovish hold. Bear = RBC/Scotiabank hawkish (3.5% terminal). Forward curve uses step function at BoC meeting months.",
   "rates_stale": false,
   "stale_reason": null
 }
