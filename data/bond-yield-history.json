@@ -2655,14 +2655,14 @@
     {
       "date": "2026-12-16",
       "boc_overnight": 2.5,
-      "bond_2yr": 3.35,
-      "bond_5yr": 3.48,
-      "bond_10yr": 3.71,
+      "bond_2yr": 3.23,
+      "bond_5yr": 3.36,
+      "bond_10yr": 3.62,
       "dates": {
-        "boc_overnight": "2026-12-08",
-        "bond_2yr": "2026-12-08",
-        "bond_5yr": "2026-12-08",
-        "bond_10yr": "2026-12-08"
+        "boc_overnight": "2026-12-09",
+        "bond_2yr": "2026-12-09",
+        "bond_5yr": "2026-12-09",
+        "bond_10yr": "2026-12-09"
       }
     }
   ]
