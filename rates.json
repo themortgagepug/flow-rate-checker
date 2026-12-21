@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "source": "Live data: BoC Valet API, Montreal Exchange CORRA Futures, Flow weekly research",
   "data_sources": {
     "boc_rate": "Bank of Canada Valet API (V39079)",
@@ -11,9 +11,9 @@
   "prime": 4.95,
   "bocRate": 2.75,
   "bondYields": {
-    "2yr": 3.14,
-    "5yr": 3.26,
-    "10yr": 3.55
+    "2yr": 3.13,
+    "5yr": 3.27,
+    "10yr": 3.58
   },
   "uninsured": {
     "1yr_fixed": 5.59,
@@ -49,303 +49,303 @@
       },
       {
         "date": "2027-01",
-        "prime": 5.01,
-        "boc": 2.81
+        "prime": 5.02,
+        "boc": 2.82
       },
       {
         "date": "2027-02",
-        "prime": 5.06,
-        "boc": 2.86
+        "prime": 5.09,
+        "boc": 2.89
       },
       {
         "date": "2027-03",
-        "prime": 5.12,
-        "boc": 2.92
-      },
-      {
-        "date": "2027-04",
         "prime": 5.16,
         "boc": 2.96
       },
       {
+        "date": "2027-04",
+        "prime": 5.21,
+        "boc": 3.01
+      },
+      {
         "date": "2027-05",
-        "prime": 5.2,
-        "boc": 3.0
+        "prime": 5.26,
+        "boc": 3.06
       },
       {
         "date": "2027-06",
-        "prime": 5.24,
-        "boc": 3.04
+        "prime": 5.32,
+        "boc": 3.12
       },
       {
         "date": "2027-07",
-        "prime": 5.27,
-        "boc": 3.07
-      },
-      {
-        "date": "2027-08",
-        "prime": 5.3,
-        "boc": 3.1
-      },
-      {
-        "date": "2027-09",
-        "prime": 5.33,
-        "boc": 3.13
-      },
-      {
-        "date": "2027-10",
         "prime": 5.35,
         "boc": 3.15
       },
       {
+        "date": "2027-08",
+        "prime": 5.39,
+        "boc": 3.19
+      },
+      {
+        "date": "2027-09",
+        "prime": 5.43,
+        "boc": 3.23
+      },
+      {
+        "date": "2027-10",
+        "prime": 5.45,
+        "boc": 3.25
+      },
+      {
         "date": "2027-11",
-        "prime": 5.37,
-        "boc": 3.17
+        "prime": 5.47,
+        "boc": 3.27
       },
       {
         "date": "2027-12",
-        "prime": 5.39,
-        "boc": 3.19
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2028-01",
-        "prime": 5.39,
-        "boc": 3.19
+        "prime": 5.5,
+        "boc": 3.3
       },
       {
         "date": "2028-02",
-        "prime": 5.4,
-        "boc": 3.2
+        "prime": 5.51,
+        "boc": 3.31
       },
       {
         "date": "2028-03",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.51,
+        "boc": 3.31
       },
       {
         "date": "2028-04",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2028-05",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2028-06",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2028-07",
-        "prime": 5.42,
-        "boc": 3.22
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2028-08",
-        "prime": 5.42,
-        "boc": 3.22
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2028-09",
-        "prime": 5.43,
-        "boc": 3.23
+        "prime": 5.53,
+        "boc": 3.33
       },
       {
         "date": "2028-10",
-        "prime": 5.43,
-        "boc": 3.23
+        "prime": 5.53,
+        "boc": 3.33
       },
       {
         "date": "2028-11",
-        "prime": 5.43,
-        "boc": 3.23
+        "prime": 5.53,
+        "boc": 3.33
       },
       {
         "date": "2028-12",
-        "prime": 5.43,
-        "boc": 3.23
+        "prime": 5.53,
+        "boc": 3.33
       },
       {
         "date": "2029-01",
-        "prime": 5.42,
-        "boc": 3.22
+        "prime": 5.52,
+        "boc": 3.32
       },
       {
         "date": "2029-02",
-        "prime": 5.42,
-        "boc": 3.22
+        "prime": 5.51,
+        "boc": 3.31
       },
       {
         "date": "2029-03",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.51,
+        "boc": 3.31
       },
       {
         "date": "2029-04",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.51,
+        "boc": 3.31
       },
       {
         "date": "2029-05",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.5,
+        "boc": 3.3
       },
       {
         "date": "2029-06",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.5,
+        "boc": 3.3
       },
       {
         "date": "2029-07",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.5,
+        "boc": 3.3
       },
       {
         "date": "2029-08",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.5,
+        "boc": 3.3
       },
       {
         "date": "2029-09",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2029-10",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2029-11",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2029-12",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-01",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-02",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-03",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-04",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-05",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-06",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-07",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-08",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-09",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-10",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-11",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2030-12",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-01",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-02",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-03",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-04",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-05",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-06",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-07",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-08",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-09",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-10",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-11",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       },
       {
         "date": "2031-12",
-        "prime": 5.41,
-        "boc": 3.21
+        "prime": 5.49,
+        "boc": 3.29
       }
     ]
   },
@@ -358,9 +358,9 @@
     },
     "base": {
       "label": "Market Pricing",
-      "terminalPrime": 5.41,
-      "terminalBoC": 3.21,
-      "description": "CORRA futures-implied: BoC to 3.21%, prime to 5.41%."
+      "terminalPrime": 5.5,
+      "terminalBoC": 3.29,
+      "description": "CORRA futures-implied: BoC to 3.29%, prime to 5.5%."
     },
     "bear": {
       "label": "Rates Rise More",
@@ -375,7 +375,7 @@
     "defaultMortgageAmount": 400000,
     "defaultAmortization": 25
   },
-  "notes": "Auto-generated 2026-12-18. Base = CORRA futures (3.21% terminal). Bull = TD/BMO dovish hold. Bear = RBC/Scotiabank hawkish (3.5% terminal). Forward curve uses step function at BoC meeting months.",
+  "notes": "Auto-generated 2026-12-21. Base = CORRA futures (3.29% terminal). Bull = TD/BMO dovish hold. Bear = RBC/Scotiabank hawkish (3.5% terminal). Forward curve uses step function at BoC meeting months.",
   "rates_stale": false,
   "stale_reason": null
 }
